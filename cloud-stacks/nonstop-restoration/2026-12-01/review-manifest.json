@@ -1,0 +1,181 @@
+{
+  "publisher": "Calgary Property Recovery Field Guide",
+  "cycle_key": "2026-12-01",
+  "page_count": 17,
+  "support_page_count": 4,
+  "total_html_page_count": 21,
+  "content_sha256": "c6599fc4a85fbbb46a06df3133da01caf4cbbffca42804f9c20912c9532b0a66",
+  "indexable": true,
+  "canonical_origin": "https://smallworldmarketing.github.io/swm-cloud-stacks-github/cloud-stacks/nonstop-restoration/2026-12-01",
+  "theme_motif": "slate",
+  "visual_archetype": "field_guide",
+  "monthly_visual_recipe": {
+    "version": 1,
+    "cycleKey": "2026-12-01",
+    "layoutFamily": "blog",
+    "masthead": "centered",
+    "hero": "editorial_lead",
+    "storyGrid": "lead_column",
+    "article": "sidebar_left",
+    "sectionOrder": [
+      "visuals",
+      "stories",
+      "official",
+      "topics",
+      "editorial",
+      "local"
+    ],
+    "footer": "compact",
+    "palette": "slate",
+    "imageTreatment": "natural",
+    "typography": "serif_reading",
+    "spacing": "balanced",
+    "fingerprintSha256": "af67ba361faded1d2ab3c4f4a05b20dc49ed40bc339c17df60beb289d5aba2ff"
+  },
+  "visual_contract": {
+    "seed_key": "af67ba361faded1d2ab3c4f4a05b20dc49ed40bc339c17df60beb289d5aba2ff",
+    "world": "Niche editorial blog with a frozen monthly composition.",
+    "first_viewport": "Publisher masthead, editorial title, and a visible route into featured stories.",
+    "visitor_path": "Home → Topics or Archive → reviewed article → related reading.",
+    "signature_interaction": "The edition carries one coherent masthead, image treatment and reading grammar across every route.",
+    "constraints": [
+      "Never clone the client business identity.",
+      "Use approved assets only and preserve their immutable receipts.",
+      "Keep the artifact executable-script free."
+    ]
+  },
+  "content_quality": {
+    "recommended_minimum_words_per_article": 650,
+    "article_word_counts": {
+      "index": 719,
+      "calgary-property-damage-recovery-planning-questions-before-booki": 714,
+      "calgary-property-damage-recovery-planning-maintenance-decisi-3": 678,
+      "calgary-property-damage-recovery-planning-options-to-compare": 733,
+      "calgary-property-damage-recovery-planning-cost-and-scope-que-3": 657,
+      "calgary-property-damage-recovery-planning-cost-and-scope-questio": 661,
+      "calgary-property-damage-recovery-planning-questions-before-b-3": 689,
+      "calgary-property-damage-recovery-planning-preparation-checkl-3": 755,
+      "calgary-property-damage-recovery-planning-maintenance-decisions": 714,
+      "calgary-property-damage-recovery-planning-timing-considerations": 785,
+      "calgary-property-damage-recovery-planning-timing-considerati-3": 728,
+      "calgary-property-damage-recovery-planning-planning-factors": 692,
+      "calgary-property-damage-recovery-planning-options-to-compare-3": 705,
+      "calgary-property-damage-recovery-planning-planning-factors-4": 743,
+      "calgary-property-damage-recovery-planning-preparation-checklist": 706,
+      "calgary-property-damage-recovery-planning-warning-signs-3": 773,
+      "calgary-property-damage-recovery-planning-warning-signs": 665
+    },
+    "articles_with_sources": 17,
+    "articles_with_media": 3,
+    "articles_with_embeds": 0,
+    "articles_with_entities": 17,
+    "articles_with_faqs": 17,
+    "topical_paths": {
+      "index": [
+        "emergency restoration company fundamentals and terminology",
+        "sequencing the first decisions after property damage"
+      ],
+      "calgary-property-damage-recovery-planning-questions-before-booki": [
+        "Provider, scope, and preparation questions",
+        "Booking checklist",
+        "Scope and permit verification"
+      ],
+      "calgary-property-damage-recovery-planning-maintenance-decisi-3": [
+        "Risks, timing, and decision triggers",
+        "post-recovery maintenance decisions",
+        "questions before approving follow-up work"
+      ],
+      "calgary-property-damage-recovery-planning-options-to-compare": [
+        "Service and option comparison",
+        "recovery path selection",
+        "matching provider type to hazard level"
+      ],
+      "calgary-property-damage-recovery-planning-cost-and-scope-que-3": [
+        "Service and option comparison",
+        "cost and scope misunderstandings",
+        "reading estimates before authorizing work"
+      ],
+      "calgary-property-damage-recovery-planning-cost-and-scope-questio": [
+        "Water Damage Restoration",
+        "cost and scope estimate review",
+        "basement flood decision"
+      ],
+      "calgary-property-damage-recovery-planning-questions-before-b-3": [
+        "Provider, scope, and preparation questions",
+        "contractor role misunderstandings",
+        "insurer and authority boundaries"
+      ],
+      "calgary-property-damage-recovery-planning-preparation-checkl-3": [
+        "Risks, timing, and decision triggers",
+        "preparation checklist",
+        "burst pipe discovery scenario"
+      ],
+      "calgary-property-damage-recovery-planning-maintenance-decisions": [
+        "Risks, timing, and decision triggers",
+        "post-recovery maintenance signs",
+        "deciding when to request re-inspection"
+      ],
+      "calgary-property-damage-recovery-planning-timing-considerations": [
+        "Mold Remediation",
+        "Risks, timing, and decision triggers",
+        "When drying stalls becomes a mould decision"
+      ],
+      "calgary-property-damage-recovery-planning-timing-considerati-3": [
+        "Risks, timing, and decision triggers",
+        "sequencing recovery decisions",
+        "questions to ask before acting"
+      ],
+      "calgary-property-damage-recovery-planning-planning-factors": [
+        "Risks, timing, and decision triggers",
+        "early planning factors",
+        "comparing what to check first"
+      ],
+      "calgary-property-damage-recovery-planning-options-to-compare-3": [
+        "Service and option comparison",
+        "mitigation versus specialist versus rebuild",
+        "choosing a scope that matches documented damage"
+      ],
+      "calgary-property-damage-recovery-planning-planning-factors-4": [
+        "Risks, timing, and decision triggers",
+        "pre-work safety and documentation checks",
+        "what to verify before entering or repairing"
+      ],
+      "calgary-property-damage-recovery-planning-preparation-checklist": [
+        "Flood Cleanup",
+        "Risks, timing, and decision triggers",
+        "First-hours entry and cleanup sequencing"
+      ],
+      "calgary-property-damage-recovery-planning-warning-signs-3": [
+        "Risks, timing, and decision triggers",
+        "recurring odour after cleanup",
+        "deciding when to escalate to specialist assessment"
+      ],
+      "calgary-property-damage-recovery-planning-warning-signs": [
+        "Mold Removal",
+        "warning signs",
+        "deciding when to call a specialist"
+      ]
+    }
+  },
+  "approved_assets": [
+    {
+      "path": "assets/monthly-3e91fb0a-ef04-4a58-a41d-60fee2e41174.webp",
+      "sha256": "431a79a05da45a6c72eedb281df5a6fae75ae47a48aa1b91f2e3f428f0057830",
+      "size_bytes": 197732,
+      "mime_type": "image/webp"
+    },
+    {
+      "path": "assets/monthly-4af1a33e-2fc9-4ae8-9ef8-9976d6712158.webp",
+      "sha256": "ebc6a0d7e62e00439899cf05c5fc58b0b5f72fd1fb7e75a56187dcfa1688c13c",
+      "size_bytes": 187298,
+      "mime_type": "image/webp"
+    },
+    {
+      "path": "assets/monthly-7a51ee5b-05eb-48f6-a13f-d73cc825a54c.webp",
+      "sha256": "67ee8637684ae1085a8fec29da0cb0064b79cedd419e66c92aaa71149c0cbe0d",
+      "size_bytes": 204384,
+      "mime_type": "image/webp"
+    }
+  ],
+  "warnings": []
+}
