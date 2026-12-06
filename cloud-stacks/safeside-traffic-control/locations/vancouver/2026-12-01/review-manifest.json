@@ -1,0 +1,156 @@
+{
+  "publisher": "Traffic Control in Vancouver",
+  "cycle_key": "2026-12-01",
+  "page_count": 17,
+  "support_page_count": 4,
+  "total_html_page_count": 21,
+  "content_sha256": "d7fe1a3d871c9fc72e7cf11e7d41dccf92cf30b19dfff5535967946d0cac4f07",
+  "indexable": true,
+  "canonical_origin": "https://smallworldmarketing.github.io/swm-cloud-stacks-github/cloud-stacks/safeside-traffic-control/locations/vancouver/2026-12-01",
+  "theme_motif": "grid",
+  "visual_archetype": "field_guide",
+  "monthly_visual_recipe": {
+    "version": 1,
+    "cycleKey": "2026-12-01",
+    "layoutFamily": "broadsheet",
+    "masthead": "centered",
+    "hero": "full_bleed",
+    "storyGrid": "stacked",
+    "article": "wide_reading",
+    "sectionOrder": [
+      "stories",
+      "visuals",
+      "topics",
+      "official",
+      "local",
+      "editorial"
+    ],
+    "footer": "compact",
+    "palette": "plum",
+    "imageTreatment": "soft_matte",
+    "typography": "mixed_editorial",
+    "spacing": "balanced",
+    "fingerprintSha256": "47b799853a3120fbfd3b79c567f731847d04fab7f86196b89b513c10a976aaa6"
+  },
+  "visual_contract": {
+    "seed_key": "47b799853a3120fbfd3b79c567f731847d04fab7f86196b89b513c10a976aaa6",
+    "world": "Niche editorial broadsheet with a frozen monthly composition.",
+    "first_viewport": "Client service masthead, verified contact details, and a visible route into helpful guides.",
+    "visitor_path": "Home → Topics or Archive → reviewed article → related reading.",
+    "signature_interaction": "The edition carries one coherent masthead, image treatment and reading grammar across every route.",
+    "constraints": [
+      "Use verified NAP and never claim an independent publisher identity.",
+      "Use approved assets only and preserve their immutable receipts.",
+      "Keep the artifact executable-script free."
+    ]
+  },
+  "content_quality": {
+    "recommended_minimum_words_per_article": 650,
+    "article_word_counts": {
+      "index": 764,
+      "flagging-services-vancouver": 667,
+      "reviewing-a-recurring-work-zone-arrangement": 683,
+      "prioritizing-work-zone-planning-constraints": 734,
+      "traffic-management-plans-vancouver": 722,
+      "lane-closure-traffic-control-vancouver": 730,
+      "event-traffic-control-vancouver": 654,
+      "recognizing-a-work-zone-review-trigger": 724,
+      "construction-traffic-control-vancouver": 712,
+      "questions-before-booking-a-traffic-control-shift": 698,
+      "checking-roles-in-a-traffic-control-proposal": 732,
+      "a-go-or-hold-framework-for-field-booking": 655,
+      "what-to-check-first-before-booking-vancouver-traffic-control": 707,
+      "eight-readiness-checks-before-mobilization": 730,
+      "maintaining-a-controlled-traffic-management-plan": 688,
+      "comparing-traffic-control-quotes-and-change-costs": 775,
+      "building-a-traffic-control-planning-timeline": 691
+    },
+    "articles_with_sources": 17,
+    "articles_with_media": 6,
+    "articles_with_embeds": 1,
+    "articles_with_entities": 17,
+    "articles_with_faqs": 17,
+    "topical_paths": {
+      "index": [
+        "traffic control",
+        "Preparation and decisions"
+      ],
+      "flagging-services-vancouver": [
+        "Local services",
+        "flagging services"
+      ],
+      "reviewing-a-recurring-work-zone-arrangement": [
+        "Preparation and decisions",
+        "Reviewing a recurring arrangement"
+      ],
+      "prioritizing-work-zone-planning-constraints": [
+        "Preparation and decisions",
+        "work-zone planning constraints"
+      ],
+      "traffic-management-plans-vancouver": [
+        "Preparation and decisions",
+        "traffic management plans"
+      ],
+      "lane-closure-traffic-control-vancouver": [
+        "Local services",
+        "Lane closures",
+        "Selecting a closure approach"
+      ],
+      "event-traffic-control-vancouver": [
+        "Local services",
+        "event traffic control Vancouver"
+      ],
+      "recognizing-a-work-zone-review-trigger": [
+        "Preparation and decisions",
+        "work zone monitoring",
+        "review triggers"
+      ],
+      "construction-traffic-control-vancouver": [
+        "Preparation and decisions",
+        "construction traffic control Vancouver",
+        "scoping before a quote"
+      ],
+      "questions-before-booking-a-traffic-control-shift": [
+        "Preparation and decisions",
+        "Questions before booking"
+      ],
+      "checking-roles-in-a-traffic-control-proposal": [
+        "Preparation and decisions",
+        "Checking roles in a traffic-control proposal"
+      ],
+      "a-go-or-hold-framework-for-field-booking": [
+        "Preparation and decisions",
+        "field booking readiness"
+      ],
+      "what-to-check-first-before-booking-vancouver-traffic-control": [
+        "Preparation and decisions",
+        "what to check first"
+      ],
+      "eight-readiness-checks-before-mobilization": [
+        "Preparation and decisions",
+        "Mobilization readiness"
+      ],
+      "maintaining-a-controlled-traffic-management-plan": [
+        "Preparation and decisions",
+        "Maintaining an active plan"
+      ],
+      "comparing-traffic-control-quotes-and-change-costs": [
+        "Preparation and decisions",
+        "Comparing quotes and scope changes"
+      ],
+      "building-a-traffic-control-planning-timeline": [
+        "Preparation and decisions",
+        "Building a planning timeline"
+      ]
+    }
+  },
+  "approved_assets": [
+    {
+      "path": "assets/safeside.webp",
+      "sha256": "54f7d0fe35ace7461e64960853be95347e858a0d513c504f6fad866479b4a094",
+      "size_bytes": 113730,
+      "mime_type": "image/webp"
+    }
+  ],
+  "warnings": []
+}
